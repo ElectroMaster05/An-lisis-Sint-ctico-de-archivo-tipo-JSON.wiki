@@ -1,0 +1,2 @@
+### Para poder añadir la funcionalidad de analizar código json se actualizaron algunos archivos, se añadió la coma simple y los dos puntos en los tokens, también se añadió la estructura de un código json en el archivo sintax.cup.
+## Con esto me quedo mas claro como añadir que pueda analizar otros códigos, siempre y cuando tengamos los caracteres que utiliza el lenguaje deseado.
